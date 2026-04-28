@@ -1,0 +1,235 @@
+export type Category = 'Maszyny' | 'Materiały' | 'Narzędzia'
+
+export interface Product {
+  id: string
+  name: string
+  category: Category
+  description: string
+  price: number
+  oldPrice?: number
+  imageUrl: string
+}
+
+export const PRODUCTS_DATA: Product[] = [
+  // ── MASZYNY ──────────────────────────────────────────────────────────────
+  {
+    id: 'm1',
+    name: 'Betoniarka elektryczna 160L',
+    category: 'Maszyny',
+    description: 'Moc 750W, bęben stalowy ocynkowany, regulowane stopki antywibracyjne. Idealna do prac fundamentowych i wylewek.',
+    price: 2490,
+    oldPrice: 2990,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'm2',
+    name: 'Zagęszczarka płytowa 90kg',
+    category: 'Maszyny',
+    description: 'Silnik spalinowy Honda GX160, płyta stalowa 500×700mm, wydajność zagęszczania do 450m²/h.',
+    price: 4200,
+    oldPrice: 4900,
+    imageUrl: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+  },
+  {
+    id: 'm3',
+    name: 'Wiertnica do słupów HW-300',
+    category: 'Maszyny',
+    description: 'Głębokość wiercenia do 1200mm, średnica świdrów 100–300mm. Napęd hydrauliczny z regulacją prędkości.',
+    price: 8750,
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80',
+  },
+  {
+    id: 'm4',
+    name: 'Pompa do betonu PRO-50',
+    category: 'Maszyny',
+    description: 'Wydajność 50m³/h, zasięg poziomy 200m, wysokość podawania 30m. Silnik Diesel 90KM.',
+    price: 38000,
+    oldPrice: 42000,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'm5',
+    name: 'Piła do betonu Husqvarna K970',
+    category: 'Maszyny',
+    description: 'Moc 5,8 KM, tarcza diamentowa 350mm, cięcie na sucho i mokro. Profesjonalna wydajność na każdym placu budowy.',
+    price: 3650,
+    oldPrice: 4100,
+    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+  },
+  {
+    id: 'm6',
+    name: 'Spawarka inwerterowa MIG 250A',
+    category: 'Maszyny',
+    description: 'Zakres prądu 10–250A, spawanie MIG/MAG/MMA. Wbudowany podajnik drutu, gotowość w 2 sekundy.',
+    price: 2100,
+    imageUrl: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80',
+  },
+  {
+    id: 'm7',
+    name: 'Rusztowanie modułowe 8m',
+    category: 'Maszyny',
+    description: 'Aluminium lotnicze, nośność 300kg/poziom, montaż bez narzędzi. Certyfikat PN-EN 1004.',
+    price: 5600,
+    oldPrice: 6200,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'm8',
+    name: 'Wibrator do betonu VH-60',
+    category: 'Maszyny',
+    description: 'Głowica 60mm, częstotliwość 200Hz, kabel 5m. Eliminuje pęcherze powietrzne, wydłuża żywotność konstrukcji.',
+    price: 890,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+
+  // ── MATERIAŁY ────────────────────────────────────────────────────────────
+  {
+    id: 'mat1',
+    name: 'Cement portlandzki CEM I 52,5R (25kg)',
+    category: 'Materiały',
+    description: 'Wysoka wytrzymałość wczesna R, klasa 52,5MPa. Do betonów konstrukcyjnych, fundamentów i elementów prefabrykowanych.',
+    price: 32,
+    oldPrice: 38,
+    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80',
+  },
+  {
+    id: 'mat2',
+    name: 'Pustak ceramiczny POROTHERM 25P+W',
+    category: 'Materiały',
+    description: 'Grubość 25cm, murowanie na cienką spoinę 1–3mm. Doskonała izolacja termiczna λ=0,10 W/(m·K).',
+    price: 4.80,
+    imageUrl: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+  },
+  {
+    id: 'mat3',
+    name: 'Styropian EPS 100 Fasada (10cm, m²)',
+    category: 'Materiały',
+    description: 'Gęstość 20kg/m³, λ=0,036 W/(m·K), odporność na ściskanie ≥100kPa. Do ociepleń ścian zewnętrznych.',
+    price: 28,
+    oldPrice: 34,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'mat4',
+    name: 'Pręt zbrojeniowy B500SP fi12 (12m)',
+    category: 'Materiały',
+    description: 'Stal żebrowana klasy B500SP, odporność na korozję, certyfikat ITB. Do zbrojenia fundamentów i stropów.',
+    price: 68,
+    imageUrl: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80',
+  },
+  {
+    id: 'mat5',
+    name: 'Folia budowlana paroizolacyjna 200µm (50m²)',
+    category: 'Materiały',
+    description: 'HDPE, odporność na rozerwanie 400N/5cm, UV-stabilizowana. Do izolacji stropodachów i podłóg na gruncie.',
+    price: 89,
+    oldPrice: 110,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'mat6',
+    name: 'Zaprawa klejowa Atlas Plus C2 (25kg)',
+    category: 'Materiały',
+    description: 'Klasa C2TE S1, odkształcalna, do płytek ceramicznych, gresu i kamienia naturalnego. Czas otwarty 30 min.',
+    price: 45,
+    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80',
+  },
+  {
+    id: 'mat7',
+    name: 'Dachówka ceramiczna Röben Piemont (m²)',
+    category: 'Materiały',
+    description: 'Angoba miedziana, masa 47kg/m², mróz-odporność F2, pokrycie od 35° nachylenia. Estetyka i trwałość przez dekady.',
+    price: 95,
+    oldPrice: 115,
+    imageUrl: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+  },
+  {
+    id: 'mat8',
+    name: 'Wełna mineralna Rockwool Frontrock MAX E (10cm)',
+    category: 'Materiały',
+    description: 'λ=0,036 W/(m·K), klasa reakcji na ogień A1, odporność na wiatr. Do fasad wentylowanych i ETICS.',
+    price: 52,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'mat9',
+    name: 'Tynk silikonowy Caparol Capatect (25kg)',
+    category: 'Materiały',
+    description: 'Faktura kornik 1,5mm, hydrofobowy, paroprzepuszczalny, 200 kolorów z bazy. Trwałość minimum 25 lat.',
+    price: 138,
+    oldPrice: 160,
+    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80',
+  },
+
+  // ── NARZĘDZIA ────────────────────────────────────────────────────────────
+  {
+    id: 'n1',
+    name: 'Wiertarko-udarowa Bosch GSB 21-2 RCT',
+    category: 'Narzędzia',
+    description: 'Moc 1300W, udar 5,4J, elektronika Vario-Lock, obrotomierz. Do betonu, kamienia i metalu.',
+    price: 1290,
+    oldPrice: 1550,
+    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+  },
+  {
+    id: 'n2',
+    name: 'Szlifierka kątowa Hilti AG 230-27D',
+    category: 'Narzędzia',
+    description: 'Moc 2700W, tarcza 230mm, ochrona przed przeciążeniem, restart po zaniku napięcia. Klasa profesjonalna.',
+    price: 1890,
+    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+  },
+  {
+    id: 'n3',
+    name: 'Niwelator laserowy Bosch GLL 3-80 G',
+    category: 'Narzędzia',
+    description: 'Trzy płaszczyzny 360°, zasięg 30m, dokładność ±0,2mm/m, IP54. Z uchwytem i etui transportowym.',
+    price: 1750,
+    oldPrice: 2100,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'n4',
+    name: 'Klucz udarowy pneumatyczny 3/4" 1800Nm',
+    category: 'Narzędzia',
+    description: 'Moment obrotowy 1800Nm, obroty luzowania 9000/min, złącze 3/4". Do montażu konstrukcji stalowych.',
+    price: 680,
+    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+  },
+  {
+    id: 'n5',
+    name: 'Zestaw kluczy udarowych Würth Master (19szt)',
+    category: 'Narzędzia',
+    description: 'Stal chromowo-molibdenowa, rozmiary 8–32mm, skrzynka organizacyjna. Odporność na skręcanie +50% vs standard.',
+    price: 420,
+    oldPrice: 520,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'n6',
+    name: 'Mieszadło do zapraw Metabo RW 18 LTX',
+    category: 'Narzędzia',
+    description: 'Akumulatorowe 18V 5Ah, bieg wolny i szybki, uchwyt mieszający 140mm. Bez kabla, pełna mobilność.',
+    price: 960,
+    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+  },
+  {
+    id: 'n7',
+    name: 'Wykrywacz instalacji Bosch D-tect 200 C',
+    category: 'Narzędzia',
+    description: 'Radar UWB, głębokość wykrywania 200mm, rozróżnia kable, rury żelazne i plastikowe. Bluetooth + app.',
+    price: 2490,
+    oldPrice: 2850,
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+  },
+  {
+    id: 'n8',
+    name: 'Nożyce do prętów Knipex 95 32 200',
+    category: 'Narzędzia',
+    description: 'Stal specjalna hartowana indukcyjnie, cięcie prętów do fi16mm. Ergonomiczne uchwyty antypoślizgowe.',
+    price: 185,
+    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+  },
+]
+
+export const PROMO_PRODUCTS = PRODUCTS_DATA.filter((p) => p.oldPrice !== undefined).slice(0, 4)

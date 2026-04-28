@@ -1,0 +1,197 @@
+<h2>Styl kart produktów</h2>
+<p class="subtitle">Wszystkie warianty używają glass effect — różnią się intensywnością bordera, cieniowania i układem elementów</p>
+
+<style>
+  body { background: #080808; }
+  .cards-demo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 24px 0;
+  }
+  .p-card {
+    border-radius: 14px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .p-card:hover { transform: translateY(-4px); }
+  .p-img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+  }
+  .p-img-placeholder {
+    width: 100%;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: rgba(224,224,224,0.3);
+  }
+  .p-body { padding: 14px 16px; }
+  .p-cat {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  .p-name { font-size: 14px; font-weight: 700; color: #E0E0E0; margin-bottom: 5px; line-height: 1.35; }
+  .p-desc { font-size: 11px; color: rgba(224,224,224,0.5); line-height: 1.5; margin-bottom: 12px; }
+  .p-price-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .p-price-new { font-size: 18px; font-weight: 900; color: #FF8C00; }
+  .p-price-old { font-size: 12px; color: rgba(224,224,224,0.35); text-decoration: line-through; }
+  .p-btn {
+    background: #FF8C00;
+    color: #080808;
+    border: none;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 8px 14px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+  }
+
+  /* VARIANT A — subtle glass, thin border */
+  .var-a {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+  }
+  .var-a .p-img-placeholder {
+    background: linear-gradient(135deg, rgba(183,65,14,0.15), rgba(255,140,0,0.06));
+  }
+  .var-a .p-cat { color: rgba(255,140,0,0.7); }
+
+  /* VARIANT B — richer glass, accent border */
+  .var-b {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,140,0,0.18);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 0 0 0px rgba(255,140,0,0.1), inset 0 1px 0 rgba(255,255,255,0.07);
+  }
+  .var-b .p-img-placeholder {
+    background: linear-gradient(135deg, rgba(183,65,14,0.2), rgba(255,140,0,0.09));
+  }
+  .var-b .p-cat { color: #FF8C00; }
+  .var-b .p-btn { border-radius: 8px; }
+
+  /* VARIANT C — dark card, image dominates */
+  .var-c {
+    background: rgba(12,12,12,0.9);
+    border: 1px solid rgba(255,255,255,0.05);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+  .var-c .p-img-placeholder {
+    background: linear-gradient(135deg, rgba(183,65,14,0.25), rgba(8,8,8,0.6));
+    height: 160px;
+  }
+  .var-c .p-body { padding: 12px 16px; }
+  .var-c .p-cat { color: rgba(255,140,0,0.8); }
+  .var-c .p-btn { background: transparent; border: 1px solid #FF8C00; color: #FF8C00; border-radius: 6px; }
+  .var-c .p-btn:hover { background: #FF8C00; color: #080808; }
+
+  .var-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(224,224,224,0.4);
+    margin-bottom: 10px;
+    text-align: center;
+  }
+</style>
+
+<div class="cards-demo">
+
+  <!-- VARIANT A -->
+  <div class="section">
+    <div class="var-label">Wariant A — Subtelny glass</div>
+    <div class="p-card var-a" onclick="">
+      <div class="p-img-placeholder">📷 zdjęcie produktu</div>
+      <div class="p-body">
+        <div class="p-cat">Maszyny</div>
+        <div class="p-name">Betoniarka elektryczna 160L</div>
+        <div class="p-desc">Moc 750W, bęben stalowy, stopki antywibracyjne. Do prac fundamentowych.</div>
+        <div class="p-price-row">
+          <div>
+            <div class="p-price-new">2 490 zł</div>
+            <div class="p-price-old">2 990 zł</div>
+          </div>
+          <button class="p-btn">+ Koszyk</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VARIANT B -->
+  <div class="section">
+    <div class="var-label">Wariant B — Akcent orange border</div>
+    <div class="p-card var-b" onclick="">
+      <div class="p-img-placeholder">📷 zdjęcie produktu</div>
+      <div class="p-body">
+        <div class="p-cat">Maszyny</div>
+        <div class="p-name">Betoniarka elektryczna 160L</div>
+        <div class="p-desc">Moc 750W, bęben stalowy, stopki antywibracyjne. Do prac fundamentowych.</div>
+        <div class="p-price-row">
+          <div>
+            <div class="p-price-new">2 490 zł</div>
+            <div class="p-price-old">2 990 zł</div>
+          </div>
+          <button class="p-btn">+ Koszyk</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VARIANT C -->
+  <div class="section">
+    <div class="var-label">Wariant C — Ciemna karta, outline CTA</div>
+    <div class="p-card var-c" onclick="">
+      <div class="p-img-placeholder">📷 zdjęcie produktu</div>
+      <div class="p-body">
+        <div class="p-cat">Maszyny</div>
+        <div class="p-name">Betoniarka elektryczna 160L</div>
+        <div class="p-desc">Moc 750W, bęben stalowy, stopki antywibracyjne. Do prac fundamentowych.</div>
+        <div class="p-price-row">
+          <div>
+            <div class="p-price-new">2 490 zł</div>
+            <div class="p-price-old">2 990 zł</div>
+          </div>
+          <button class="p-btn">+ Koszyk</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="options">
+  <div class="option" data-choice="a" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Subtelny glass — biały border</h3>
+      <p><code>bg-white/4, border-white/8</code> — elegancki, wyciszony, premium minimal</p>
+    </div>
+  </div>
+  <div class="option" data-choice="b" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Akcent orange border — cieplejszy</h3>
+      <p><code>bg-white/6, border-orange/18</code> — bardziej "branżowy", akcent koloru przebija się przez kartę</p>
+    </div>
+  </div>
+  <div class="option" data-choice="c" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Ciemna karta + outline CTA</h3>
+      <p><code>bg-black/90, border-white/5</code> — przycisk outline, bardziej techniczny wygląd</p>
+    </div>
+  </div>
+</div>

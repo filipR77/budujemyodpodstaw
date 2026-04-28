@@ -1,0 +1,158 @@
+<h2>Układ Hero Section</h2>
+<p class="subtitle">Twoja specyfikacja definiuje treść — teraz wybierz układ wizualny, który najlepiej pasuje do marki "Budujemy od Podstaw"</p>
+
+<style>
+  .hero-mock {
+    background: #080808;
+    border-radius: 12px;
+    padding: 40px 32px;
+    position: relative;
+    overflow: hidden;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .hero-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.18;
+  }
+  .blob-1 { width: 200px; height: 200px; background: #B7410E; top: -60px; right: -40px; }
+  .blob-2 { width: 150px; height: 150px; background: #B7410E; bottom: -40px; left: 10%; opacity: 0.10; }
+  .hero-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #FF8C00;
+    margin-bottom: 12px;
+  }
+  .hero-h1-lg { font-size: 38px; font-weight: 900; color: #E0E0E0; line-height: 1.1; margin-bottom: 14px; }
+  .hero-h1-md { font-size: 30px; font-weight: 900; color: #E0E0E0; line-height: 1.2; margin-bottom: 14px; }
+  .hero-sub { font-size: 14px; color: rgba(224,224,224,0.65); line-height: 1.6; max-width: 480px; margin-bottom: 24px; }
+  .hero-cta {
+    display: inline-block;
+    background: #FF8C00;
+    color: #080808;
+    font-weight: 800;
+    font-size: 13px;
+    padding: 12px 28px;
+    border-radius: 6px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    width: fit-content;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,140,0,0.12);
+    border: 1px solid rgba(255,140,0,0.3);
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 12px;
+    color: #FF8C00;
+    margin-bottom: 16px;
+    width: fit-content;
+  }
+  .hero-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+  }
+  .hero-right-img {
+    background: linear-gradient(135deg, rgba(183,65,14,0.25) 0%, rgba(255,140,0,0.08) 100%);
+    border-radius: 10px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(224,224,224,0.25);
+    font-size: 12px;
+    border: 1px solid rgba(255,140,0,0.15);
+  }
+  .hero-stats {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+  }
+  .stat-item { text-align: center; }
+  .stat-num { font-size: 20px; font-weight: 900; color: #FF8C00; }
+  .stat-label { font-size: 10px; color: rgba(224,224,224,0.45); text-transform: uppercase; letter-spacing: 1px; }
+  .hero-centered { text-align: center; align-items: center; }
+  .hero-centered .hero-sub { margin-left: auto; margin-right: auto; }
+  .hero-centered .hero-cta { margin: 0 auto; }
+</style>
+
+<div class="cards">
+
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 0; background: #0d0d0d;">
+      <div class="hero-mock">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+        <div style="position:relative;z-index:1">
+          <div class="hero-label">Profesjonalne materiały budowlane</div>
+          <div class="hero-h1-lg">Budujesz.<br><span style="color:#FF8C00">My dostarczamy.</span></div>
+          <div class="hero-sub">Solidność od fundamentów po dach — materiały i maszyny dla profesjonalistów</div>
+          <div class="hero-cta">Sprawdź ofertę →</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A — Pełny ekran, tekst centralny (Left-aligned)</h3>
+      <p>Headline rozbita na dwie linie z akcentem w kolorze. Subheadline + single CTA. Maksymalny impact, minimalizm.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 0; background: #0d0d0d;">
+      <div class="hero-mock">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+        <div style="position:relative;z-index:1" class="hero-split">
+          <div>
+            <div class="hero-badge">⚡ Szybka dostawa</div>
+            <div class="hero-h1-md">Budujesz.<br>My dostarczamy.</div>
+            <div class="hero-sub" style="font-size:12px">Materiały i maszyny dla profesjonalistów.</div>
+            <div class="hero-cta" style="font-size:11px;padding:10px 20px">Sprawdź ofertę →</div>
+          </div>
+          <div class="hero-right-img">[ zdjęcie / ilustracja ]</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B — Split layout: tekst + obraz</h3>
+      <p>Lewa kolumna z treścią, prawa z wizualem (zdjęcie produktu / logo). Bardziej "klasyczny" e-commerce feel.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding: 0; background: #0d0d0d;">
+      <div class="hero-mock hero-centered" style="display:flex;flex-direction:column;align-items:center;text-align:center;">
+        <div class="hero-blob blob-1"></div>
+        <div class="hero-blob blob-2"></div>
+        <div style="position:relative;z-index:1;display:flex;flex-direction:column;align-items:center">
+          <div class="hero-badge" style="margin-bottom:14px">🏗️ Dla profesjonalistów</div>
+          <div class="hero-h1-lg" style="text-align:center">Budujesz.<br><span style="color:#FF8C00">My dostarczamy.</span></div>
+          <div class="hero-sub" style="text-align:center;font-size:13px">Solidność od fundamentów po dach</div>
+          <div class="hero-cta">Sprawdź ofertę →</div>
+          <div class="hero-stats">
+            <div class="stat-item"><div class="stat-num">25+</div><div class="stat-label">produktów</div></div>
+            <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">kategorie</div></div>
+            <div class="stat-item"><div class="stat-num">24h</div><div class="stat-label">dostawa</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C — Wyśrodkowany + mini-statystyki</h3>
+      <p>Centralny układ z badge, headline, CTA i paskiem statystyk (np. 25+ produktów, 24h dostawa). Buduje zaufanie od razu.</p>
+    </div>
+  </div>
+
+</div>

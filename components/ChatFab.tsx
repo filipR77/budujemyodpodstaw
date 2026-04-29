@@ -3,8 +3,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 
-const PHONE = '+48 577 214 890'
-const EMAIL = 'biuro@budujemyodpodstaw.pl'
 
 type Message = {
   from: 'site' | 'client'
@@ -16,16 +14,12 @@ const INITIAL_MESSAGE: Message = {
   text: 'Witamy w Budujemy od Podstaw!\nCzego potrzebujesz?',
 }
 
-const AUTO_REPLY: Message = {
-  from: 'site',
-  text: `Niestety, ale obecnie żaden konsultant nie jest dostępny. Skontaktuj się z nami telefonicznie ${PHONE} bądź wyślij wiadomość e-mailem ${EMAIL}.`,
-}
-
 export default function ChatFab() {
   const [isBubbleVisible, setIsBubbleVisible] = useState(false)
   const [isOpen, setIsOpen] = useState(false)
   const [messages, setMessages] = useState<Message[]>([INITIAL_MESSAGE])
   const [input, setInput] = useState('')
+  const [isLoading, setIsLoading] = useState(false)
   const bottomRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -46,11 +40,25 @@ export default function ChatFab() {
     setIsOpen(true)
   }
 
-  function handleSend() {
+  async function handleSend() {
     const trimmed = input.trim()
-    if (!trimmed) return
-    setMessages(prev => [...prev, { from: 'client', text: trimmed }, AUTO_REPLY])
+    if (!trimmed || isLoading) return
+    setMessages(prev => [...prev, { from: 'client', text: trimmed }])
     setInput('')
+    setIsLoading(true)
+    try {
+      const res = await fetch('/api/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: trimmed }),
+      })
+      const data = await res.json()
+      setMessages(prev => [...prev, { from: 'site', text: data.reply }])
+    } catch {
+      setMessages(prev => [...prev, { from: 'site', text: 'Przepraszam, wystąpił błąd. Spróbuj ponownie.' }])
+    } finally {
+      setIsLoading(false)
+    }
   }
 
   function handleKeyDown(e: React.KeyboardEvent<HTMLInputElement>) {
@@ -115,6 +123,13 @@ export default function ChatFab() {
                   </div>
                 </div>
               ))}
+              {isLoading && (
+                <div className="flex justify-start">
+                  <div className="px-3 py-2 text-sm" style={{ background: 'rgba(255,255,255,0.06)', color: '#E0E0E0' }}>
+                    <span className="animate-pulse">...</span>
+                  </div>
+                </div>
+              )}
               <div ref={bottomRef} />
             </div>
 

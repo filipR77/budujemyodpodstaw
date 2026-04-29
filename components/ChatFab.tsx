@@ -2,7 +2,8 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-
+import { useCart } from '@/context/CartContext'
+import { PRODUCTS_DATA } from '@/data/products'
 
 type Message = {
   from: 'site' | 'client'
@@ -21,6 +22,7 @@ export default function ChatFab() {
   const [input, setInput] = useState('')
   const [isLoading, setIsLoading] = useState(false)
   const bottomRef = useRef<HTMLDivElement>(null)
+  const { addItem } = useCart()
 
   useEffect(() => {
     const showTimer = window.setTimeout(() => setIsBubbleVisible(true), 250)
@@ -54,6 +56,13 @@ export default function ChatFab() {
       })
       const data = await res.json()
       setMessages(prev => [...prev, { from: 'site', text: data.reply }])
+
+      if (Array.isArray(data.addToCart) && data.addToCart.length > 0) {
+        for (const id of data.addToCart) {
+          const product = PRODUCTS_DATA.find(p => p.id === id)
+          if (product) addItem(product)
+        }
+      }
     } catch {
       setMessages(prev => [...prev, { from: 'site', text: 'Przepraszam, wystąpił błąd. Spróbuj ponownie.' }])
     } finally {
@@ -66,20 +75,28 @@ export default function ChatFab() {
   }
 
   return (
+    <>
+      {isOpen && (
+        <div
+          className="hidden md:block fixed inset-0 z-[39]"
+          onClick={() => setIsOpen(false)}
+        />
+      )}
     <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3 md:bottom-8 md:right-8">
       {/* Chat window */}
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, y: 32, scale: 0.94, originX: 1, originY: 1 }}
-            animate={{ opacity: 1, y: 0, scale: 1, originX: 1, originY: 1 }}
-            exit={{ opacity: 0, y: 24, scale: 0.95, originX: 1, originY: 1 }}
+            initial={{ opacity: 0, scale: 0.94 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.95 }}
             transition={{
               duration: 0.4,
               ease: [0.16, 1, 0.3, 1],
             }}
             className="flex flex-col overflow-hidden rounded-none shadow-[0_20px_60px_rgba(0,0,0,0.5)]"
             style={{
+              transformOrigin: 'bottom right',
               width: 320,
               height: 420,
               background: '#0e0e0e',
@@ -108,7 +125,14 @@ export default function ChatFab() {
             </div>
 
             {/* Messages */}
-            <div className="flex-1 overflow-y-auto overscroll-contain px-4 py-4 space-y-3 [&::-webkit-scrollbar]:hidden" style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}>
+            <div
+              data-lenis-prevent
+              className="flex-1 min-h-0 overflow-y-auto overscroll-contain px-4 py-4 space-y-3"
+              style={{
+                scrollbarWidth: 'thin',
+                scrollbarColor: 'rgba(255,140,0,0.4) transparent',
+              }}
+            >
               {messages.map((msg, i) => (
                 <div key={i} className={`flex ${msg.from === 'client' ? 'justify-end' : 'justify-start'}`}>
                   <div
@@ -206,5 +230,6 @@ export default function ChatFab() {
         </motion.button>
       </div>
     </div>
+    </>
   )
 }

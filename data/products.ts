@@ -19,7 +19,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Moc 750W, bęben stalowy ocynkowany, regulowane stopki antywibracyjne. Idealna do prac fundamentowych i wylewek.',
     price: 2490,
     oldPrice: 2990,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1590674899484-d5640e854abe?w=600&q=80',
   },
   {
     id: 'm2',
@@ -28,7 +28,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Silnik spalinowy Honda GX160, płyta stalowa 500×700mm, wydajność zagęszczania do 450m²/h.',
     price: 4200,
     oldPrice: 4900,
-    imageUrl: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
   },
   {
     id: 'm3',
@@ -36,7 +36,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Maszyny',
     description: 'Głębokość wiercenia do 1200mm, średnica świdrów 100–300mm. Napęd hydrauliczny z regulacją prędkości.',
     price: 8750,
-    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?w=600&q=80',
   },
   {
     id: 'm4',
@@ -45,7 +45,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Wydajność 50m³/h, zasięg poziomy 200m, wysokość podawania 30m. Silnik Diesel 90KM.',
     price: 38000,
     oldPrice: 42000,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600&q=80',
   },
   {
     id: 'm5',
@@ -54,7 +54,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Moc 5,8 KM, tarcza diamentowa 350mm, cięcie na sucho i mokro. Profesjonalna wydajność na każdym placu budowy.',
     price: 3650,
     oldPrice: 4100,
-    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1508873699372-7aeab60b44ab?w=600&q=80',
   },
   {
     id: 'm6',
@@ -71,7 +71,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Aluminium lotnicze, nośność 300kg/poziom, montaż bez narzędzi. Certyfikat PN-EN 1004.',
     price: 5600,
     oldPrice: 6200,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1503387837-b154d5074bd2?w=600&q=80',
   },
   {
     id: 'm8',
@@ -79,7 +79,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Maszyny',
     description: 'Głowica 60mm, częstotliwość 200Hz, kabel 5m. Eliminuje pęcherze powietrzne, wydłuża żywotność konstrukcji.',
     price: 890,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1567361808960-dec9cb578182?w=600&q=80',
   },
 
   // ── MATERIAŁY ────────────────────────────────────────────────────────────
@@ -90,7 +90,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Wysoka wytrzymałość wczesna R, klasa 52,5MPa. Do betonów konstrukcyjnych, fundamentów i elementów prefabrykowanych.',
     price: 32,
     oldPrice: 38,
-    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1559825481-12a05cc00344?w=600&q=80',
   },
   {
     id: 'mat2',
@@ -98,7 +98,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Materiały',
     description: 'Grubość 25cm, murowanie na cienką spoinę 1–3mm. Doskonała izolacja termiczna λ=0,10 W/(m·K).',
     price: 4.80,
-    imageUrl: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1590247813835-5b8be2421ed2?w=600&q=80',
   },
   {
     id: 'mat3',
@@ -107,7 +107,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Gęstość 20kg/m³, λ=0,036 W/(m·K), odporność na ściskanie ≥100kPa. Do ociepleń ścian zewnętrznych.',
     price: 28,
     oldPrice: 34,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80',
   },
   {
     id: 'mat4',
@@ -115,7 +115,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Materiały',
     description: 'Stal żebrowana klasy B500SP, odporność na korozję, certyfikat ITB. Do zbrojenia fundamentów i stropów.',
     price: 68,
-    imageUrl: 'https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1618090585009-4c4e31b55f8d?w=600&q=80',
   },
   {
     id: 'mat5',
@@ -124,7 +124,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'HDPE, odporność na rozerwanie 400N/5cm, UV-stabilizowana. Do izolacji stropodachów i podłóg na gruncie.',
     price: 89,
     oldPrice: 110,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1588854337115-1c67d9247e4d?w=600&q=80',
   },
   {
     id: 'mat6',
@@ -132,7 +132,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Materiały',
     description: 'Klasa C2TE S1, odkształcalna, do płytek ceramicznych, gresu i kamienia naturalnego. Czas otwarty 30 min.',
     price: 45,
-    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1564540583246-934409427776?w=600&q=80',
   },
   {
     id: 'mat7',
@@ -141,7 +141,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Angoba miedziana, masa 47kg/m², mróz-odporność F2, pokrycie od 35° nachylenia. Estetyka i trwałość przez dekady.',
     price: 95,
     oldPrice: 115,
-    imageUrl: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1632759145351-1d592919f522?w=600&q=80',
   },
   {
     id: 'mat8',
@@ -149,7 +149,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Materiały',
     description: 'λ=0,036 W/(m·K), klasa reakcji na ogień A1, odporność na wiatr. Do fasad wentylowanych i ETICS.',
     price: 52,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80',
   },
   {
     id: 'mat9',
@@ -158,7 +158,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Faktura kornik 1,5mm, hydrofobowy, paroprzepuszczalny, 200 kolorów z bazy. Trwałość minimum 25 lat.',
     price: 138,
     oldPrice: 160,
-    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?w=600&q=80',
   },
 
   // ── NARZĘDZIA ────────────────────────────────────────────────────────────
@@ -177,7 +177,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Narzędzia',
     description: 'Moc 2700W, tarcza 230mm, ochrona przed przeciążeniem, restart po zaniku napięcia. Klasa profesjonalna.',
     price: 1890,
-    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1558618047-f4e80d686b98?w=600&q=80',
   },
   {
     id: 'n3',
@@ -186,7 +186,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Trzy płaszczyzny 360°, zasięg 30m, dokładność ±0,2mm/m, IP54. Z uchwytem i etui transportowym.',
     price: 1750,
     oldPrice: 2100,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&q=80',
   },
   {
     id: 'n4',
@@ -194,7 +194,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Narzędzia',
     description: 'Moment obrotowy 1800Nm, obroty luzowania 9000/min, złącze 3/4". Do montażu konstrukcji stalowych.',
     price: 680,
-    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=600&q=80',
   },
   {
     id: 'n5',
@@ -203,7 +203,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Stal chromowo-molibdenowa, rozmiary 8–32mm, skrzynka organizacyjna. Odporność na skręcanie +50% vs standard.',
     price: 420,
     oldPrice: 520,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1586864387789-628af9feed72?w=600&q=80',
   },
   {
     id: 'n6',
@@ -211,7 +211,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Narzędzia',
     description: 'Akumulatorowe 18V 5Ah, bieg wolny i szybki, uchwyt mieszający 140mm. Bez kabla, pełna mobilność.',
     price: 960,
-    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1581092335397-9583eb92d232?w=600&q=80',
   },
   {
     id: 'n7',
@@ -220,7 +220,7 @@ export const PRODUCTS_DATA: Product[] = [
     description: 'Radar UWB, głębokość wykrywania 200mm, rozróżnia kable, rury żelazne i plastikowe. Bluetooth + app.',
     price: 2490,
     oldPrice: 2850,
-    imageUrl: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=600&q=80',
   },
   {
     id: 'n8',
@@ -228,7 +228,7 @@ export const PRODUCTS_DATA: Product[] = [
     category: 'Narzędzia',
     description: 'Stal specjalna hartowana indukcyjnie, cięcie prętów do fi16mm. Ergonomiczne uchwyty antypoślizgowe.',
     price: 185,
-    imageUrl: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=600&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1542621334-a254cf47733d?w=600&q=80',
   },
 ]
 
